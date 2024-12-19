@@ -7,10 +7,12 @@
 
 ## Features
 
+- 🚀 [Angular 19](https://blog.angular.dev/meet-angular-v19-7b29dfd05b84)
 - 📁 Clean architecture. Layered file structure
 - 🛡️ TypeScript bulletproof typing
 - 🎨 Design System and UI: [Tailwind CSS](https://tailwindcss.com/)
 - 🖌️ Code format: [angular-eslint](https://github.com/angular-eslint/angular-eslint?tab=readme-ov-file#quick-start)
+- 🧰 State Manager: [NgRx](https://ngrx.io/)
 - 🐩 Git hooks: [Husky](https://www.npmjs.com/package/husky)
 
 <hr>
